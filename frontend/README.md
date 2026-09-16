@@ -36,9 +36,9 @@ lib/
                    # listener mixin
   modules/
     asha/         # Today's Sessions / My Patients / Sync
-                  # (docs/claude_SIH26003-04-asha-dashboard-spec.md)
+                  # (docs/claude-04-asha-dashboard-spec.md)
     caregiver/    # Dashboard / Reminders / Alerts / Digest
-                  # (docs/claude_SIH26003-05-caregiver-dashboard-spec.md)
+                  # (docs/claude-05-caregiver-dashboard-spec.md)
     patient/      # Welcome -> profile pick -> voice check-in -> home dashboard, with
                   # games, reminders, family, personal-fact recall, daily-living
                   # guidance and an SOS button (see lib/modules/patient/MODULE_NOTES.md

@@ -1,4 +1,4 @@
-# SIH26003 — ASHA Module Spec (for Claude Code)
+# Smriti — ASHA Module Spec (for Claude Code)
 
 Build target: the ASHA-facing surface of the Flutter app. This is the **core delivery mechanism** of the whole product (novelty claim #2 — group CST on one shared tablet). Get this right before polish anywhere else.
 

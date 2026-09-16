@@ -1,10 +1,12 @@
-# SIH26003 — Problem Context (for Claude Code)
+# Smriti — Problem Context (for Claude Code)
 
 Read this before writing any feature. Every screen, field, and flow should trace back to something here.
 
 ## Problem Statement
-**SIH26003** — AI-Based Cognitive Gaming and Memory Assistance Platform for Elderly Dementia Patients in the North Eastern Region (NER).
-Ministry: MDoNER · Category: Software
+Smriti — an AI-based cognitive gaming and memory-assistance platform for people with
+memory-related conditions (early dementia, mild cognitive impairment, post-stroke and
+post-TBI memory loss, age-related decline), built around community health workers rather
+than a smartphone-literate, always-connected user.
 
 ## One-line positioning
 An AI-powered cognitive gaming and memory assistance platform for elderly dementia patients in NER, using culturally adapted cognitive stimulation activities and an offline-first, community-care delivery model.

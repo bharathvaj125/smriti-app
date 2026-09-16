@@ -1,4 +1,4 @@
-# SIH26003 — Novelty & Positioning (for Claude Code)
+# Smriti — Novelty & Positioning (for Claude Code)
 
 Use this to keep feature decisions, copy, and UI language consistent with what the team is claiming in the pitch. If a feature you're building contradicts something here, flag it — don't silently build around it.
 

@@ -1,4 +1,4 @@
-# Elder Companion — Patient Home Dashboard (SIH26003, Team Synapse)
+# Elder Companion — Patient Home Dashboard
 
 Flutter prototype of the **"Patient — Individual Daily Mode"** flow from the
 pitch deck: her own phone, her own time.
@@ -101,7 +101,7 @@ The project includes the required Flutter Web `model-viewer.min.js` bootstrap fo
 `flutter run -d chrome`. The Kuzu model is loaded from `assets/character/kuzu.glb`
 and its named animations are controlled by `CompanionController`.
 
-## SIH26003 Patient Module Spec — Phases 1–3
+## Patient Module Spec — Phases 1–3
 
 This build now implements all three phases of the patient module spec:
 Phase 1 (comfort-building intro, the wrong-answer rephrase ladder, reminder

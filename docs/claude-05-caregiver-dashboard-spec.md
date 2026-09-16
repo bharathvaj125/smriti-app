@@ -1,4 +1,4 @@
-# SIH26003 — Caregiver Module Spec (for Claude Code)
+# Smriti — Caregiver Module Spec (for Claude Code)
 
 Build target: the caregiver-facing surface of the Flutter app. This is the "**memory assistance**" half of the product (as distinct from the cognitive games) — don't let it end up as an afterthought screen, it's named explicitly in the problem statement.
 

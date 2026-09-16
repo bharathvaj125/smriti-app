@@ -1,4 +1,4 @@
-# SIH26003 — Tech Stack & Architecture (for Claude Code)
+# Smriti — Tech Stack & Architecture (for Claude Code)
 
 This is the locked stack decision. Don't introduce alternative frameworks/libraries without checking with the team first.
 
